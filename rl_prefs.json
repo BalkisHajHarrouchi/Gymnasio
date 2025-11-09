@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "faults": {
+    "trunk_lean_high": {
+      "domains": {
+        "fig-gymnastics.com": 10,
+        "gymnastics.sport": 10,
+        "usagym.org": 8
+      },
+      "channels": {},
+      "keywords": {},
+      "history": {
+        "videos": [
+          "Ysj9ws7Y7BU",
+          "https://www.youtube.com/watch?v=",
+          "0RPYmDGm8aA",
+          "c01p9AKlpKk",
+          "nNsq51__Wzc",
+          "5u46fI1n5wU",
+          "IXKUcW26mQs"
+        ],
+        "channels": [
+          "The Yee Three",
+          "Gymnastics Method",
+          "Scoree",
+          "Hafthor Bjornsson",
+          "Haley Kalil",
+          "Syd the Yogi"
+        ]
+      }
+    }
+  }
+}

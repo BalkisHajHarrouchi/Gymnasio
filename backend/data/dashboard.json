@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2025-11-08T20:23:03Z",
+  "session": {
+    "first_session": {
+      "squat": {
+        "sets": 3,
+        "reps": 10
+      },
+      "push": {
+        "sets": 3,
+        "reps": 10
+      }
+    }
+  },
+  "summaries": {
+    "squat": {
+      "type": "workout_summary",
+      "error": "no_json_block_found"
+    },
+    "push": {
+      "type": "workout_summary",
+      "error": "no_json_block_found"
+    }
+  },
+  "quick": {
+    "squat_label": null,
+    "push_label": null
+  }
+}

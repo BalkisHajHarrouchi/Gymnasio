@@ -1,0 +1,129 @@
+{
+  "sessions": [
+    {
+      "day": "mon",
+      "type": "cardio",
+      "intensity": "hard",
+      "duration": 10,
+      "exercises": [
+        {
+          "name": "Squats",
+          "sets": 3,
+          "reps": 10
+        },
+        {
+          "name": "Push-ups",
+          "sets": 3,
+          "reps": 10
+        }
+      ],
+      "target_calories": 180.0
+    },
+    {
+      "day": "wed",
+      "type": "cardio",
+      "intensity": "moderate",
+      "duration": 10,
+      "exercises": [
+        {
+          "name": "Squats",
+          "sets": 3,
+          "reps": 10
+        },
+        {
+          "name": "Push-ups",
+          "sets": 3,
+          "reps": 10
+        },
+        {
+          "name": "Lunges",
+          "sets": 2,
+          "reps": 10
+        }
+      ],
+      "target_calories": 180.0
+    },
+    {
+      "day": "fri",
+      "type": "cardio",
+      "intensity": "easy",
+      "duration": 10,
+      "exercises": [
+        {
+          "name": "Squats",
+          "sets": 3,
+          "reps": 10
+        },
+        {
+          "name": "Push-ups",
+          "sets": 3,
+          "reps": 10
+        },
+        {
+          "name": "Planks",
+          "sets": 2,
+          "reps": 10
+        }
+      ],
+      "target_calories": 160.8
+    }
+  ],
+  "meals": [
+    {
+      "day": "mon",
+      "meals": [
+        "Oatmeal with banana",
+        "Grilled chicken with quinoa",
+        "Steamed vegetables"
+      ]
+    },
+    {
+      "day": "tue",
+      "meals": [
+        "Scrambled eggs with whole wheat toast",
+        "Turkey and avocado wrap",
+        "Mixed greens salad"
+      ]
+    },
+    {
+      "day": "wed",
+      "meals": [
+        "Greek yogurt with berries",
+        "Grilled salmon with brown rice",
+        "Roasted sweet potatoes"
+      ]
+    },
+    {
+      "day": "thu",
+      "meals": [
+        "Smoothie bowl with spinach and almond milk",
+        "Chicken and quinoa bowl",
+        "Steamed broccoli"
+      ]
+    },
+    {
+      "day": "fri",
+      "meals": [
+        "Avocado toast with scrambled eggs",
+        "Lentil soup with whole grain bread",
+        "Mixed berries with Greek yogurt"
+      ]
+    },
+    {
+      "day": "sat",
+      "meals": [
+        "Overnight oats",
+        "Grilled chicken with roasted vegetables",
+        "Quinoa and black bean salad"
+      ]
+    },
+    {
+      "day": "sun",
+      "meals": [
+        "Breakfast burrito with scrambled eggs and black beans",
+        "Turkey and cheese sandwich on whole wheat",
+        "Carrot sticks with hummus"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+[
+  {
+    "analysis_id": "gym1.mp4_20251109_063308",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T06:33:08.137796",
+    "movement_coherence_analysis": {
+      "overall_score": 0.333,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.216,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.639,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.925
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.216,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.639,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.925
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym1.mp4_20251109_063404",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T06:34:04.994883",
+    "movement_coherence_analysis": {
+      "overall_score": 0.333,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.214,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.638,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.924
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.214,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.638,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.924
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym1.mp4_20251109_064217",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T06:42:17.649751",
+    "movement_coherence_analysis": {
+      "overall_score": 0.333,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.214,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.638,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.924
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.214,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.638,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.924
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym3.mp4_20251109_064448",
+    "video_file": "gym3.mp4",
+    "analysis_timestamp": "2025-11-09T06:44:48.346587",
+    "movement_coherence_analysis": {
+      "overall_score": 0.351,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.194,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.786,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.932
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.194,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.786,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.932
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym3.mp4_20251109_064527",
+    "video_file": "gym3.mp4",
+    "analysis_timestamp": "2025-11-09T06:45:27.177034",
+    "movement_coherence_analysis": {
+      "overall_score": 0.351,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.194,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.786,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.932
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.194,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.786,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.932
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym1.mp4_20251109_074405",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T07:44:05.733774",
+    "movement_coherence_analysis": {
+      "overall_score": 0.333,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.214,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.638,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.924
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.214,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.638,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.924
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym1-5.mp4_20251109_121022",
+    "video_file": "gym1-5.mp4",
+    "analysis_timestamp": "2025-11-09T12:10:22.094108",
+    "movement_coherence_analysis": {
+      "overall_score": 0.333,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.216,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.639,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.925
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.216,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.639,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.925
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym4-2-1.mp4_20251109_121854",
+    "video_file": "gym4-2-1.mp4",
+    "analysis_timestamp": "2025-11-09T12:18:54.213275",
+    "movement_coherence_analysis": {
+      "overall_score": 0.669,
+      "performance_level": "\ud83d\udcab GOOD COORDINATION",
+      "component_breakdown": {
+        "velocity_consistency": 0.665,
+        "trajectory_smoothness": 0.901,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.921,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.987
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.665,
+        "trajectory_smoothness": 0.901,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.921,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.987
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  },
+  {
+    "analysis_id": "gym1-6.mp4_20251109_130315",
+    "video_file": "gym1-6.mp4",
+    "analysis_timestamp": "2025-11-09T13:03:15.714118",
+    "movement_coherence_analysis": {
+      "overall_score": 0.333,
+      "performance_level": "\ud83d\udd04 NEEDS PRACTICE",
+      "component_breakdown": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.216,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.639,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.925
+      },
+      "technical_metrics": {
+        "velocity_consistency": 0.1,
+        "trajectory_smoothness": 0.216,
+        "torso_stability": 0.1,
+        "limb_coordination": 0.639,
+        "movement_rhythm": 0.1,
+        "flow_continuity": 0.925
+      }
+    },
+    "interpretation_guide": {
+      "velocity_consistency": "How consistent movement speeds are throughout",
+      "trajectory_smoothness": "Smoothness of body center movement path",
+      "torso_stability": "How stable the core remains during movement",
+      "limb_coordination": "Synchronization between arms and legs",
+      "movement_rhythm": "Presence of consistent timing patterns",
+      "flow_continuity": "Seamless transitions between movements"
+    },
+    "analysis_metadata": {
+      "data_quality": "HIGH",
+      "frames_analyzed": 6,
+      "version": "1.0"
+    }
+  }
+]

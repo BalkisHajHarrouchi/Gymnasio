@@ -1,0 +1,672 @@
+[
+  {
+    "analysis_id": "gym1.mp4_20251109_061924",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T06:19:24.082745",
+    "analysis_metadata": {
+      "timestamp": "2025-11-09T05:19:24",
+      "data_points": 11,
+      "fps": 30.0,
+      "version": "2.0"
+    },
+    "performance_summary": {
+      "landing_quality_score": 0.184,
+      "performance_level": "\ud83d\udcdd NEEDS IMPROVEMENT",
+      "performance_color": "\ud83d\udd34",
+      "stability_index": 0.6
+    },
+    "technical_metrics": {
+      "trunk_lean": 92.998,
+      "valgus": 80.667,
+      "hip_flexion": 131.063,
+      "knee_flexion": 146.586,
+      "ankle_dorsiflexion": 18.0,
+      "initial_balance": 0.631,
+      "final_balance": 0.63,
+      "steps": 3,
+      "stick_hold": 0.333,
+      "sway_distance": 0.025,
+      "stability_index": 0.6
+    },
+    "fault_analysis": {
+      "trunk_lean": 1.0,
+      "steps": 1.0,
+      "valgus": 1.0,
+      "short_stick": 0.667,
+      "stability_sway": 0.506,
+      "stability_index": 0.4
+    },
+    "elite_comparison": {
+      "metrics": [
+        "Trunk Lean (\u00b0)",
+        "Steps",
+        "Valgus (\u00b0)",
+        "Stick Hold (s)",
+        "Sway Distance",
+        "Stability Index",
+        "Hip Flexion (\u00b0)",
+        "Knee Flexion (\u00b0)",
+        "Overall Quality"
+      ],
+      "athlete_values": [
+        "93.0\u00b0",
+        3,
+        "80.7\u00b0",
+        "0.33s",
+        "0.025",
+        "0.600",
+        "131.1\u00b0",
+        "146.6\u00b0",
+        "0.184"
+      ],
+      "elite_standards": [
+        "\u22648.0\u00b0",
+        "0",
+        "\u22646.0\u00b0",
+        "\u22652.5s",
+        "<0.020",
+        ">0.92",
+        "125-140\u00b0",
+        "135-150\u00b0",
+        ">0.90"
+      ],
+      "assessment": [
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average"
+      ]
+    },
+    "coaching_recommendations": [
+      "\ud83d\udea8 CRITICAL: Excessive trunk lean - Immediate focus on core bracing and vertical alignment",
+      "\ud83d\udea8 CRITICAL: Multiple steps - Develop single-leg stability and landing confidence",
+      "\ud83d\udea8 CRITICAL: Significant knee valgus - Urgent focus on glute strengthening and knee alignment",
+      "\u23f1\ufe0f TECHNICAL: Stick hold duration (0.3s) - Practice 'freeze' positions",
+      "\ud83d\udd04 STABILITY: Excessive body movement - Incorporate proprioception training"
+    ],
+    "training_focus": [
+      "Core stability drills",
+      "Vertical alignment practice",
+      "Plyometric landings"
+    ]
+  },
+  {
+    "analysis_id": "gym1.mp4_20251109_063331",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T06:33:31.572240",
+    "analysis_metadata": {
+      "timestamp": "2025-11-09T05:33:31",
+      "data_points": 11,
+      "fps": 30.0,
+      "version": "2.0"
+    },
+    "performance_summary": {
+      "landing_quality_score": 0.188,
+      "performance_level": "\ud83d\udcdd NEEDS IMPROVEMENT",
+      "performance_color": "\ud83d\udd34",
+      "stability_index": 0.6
+    },
+    "technical_metrics": {
+      "trunk_lean": 92.255,
+      "valgus": 82.15,
+      "hip_flexion": 130.62,
+      "knee_flexion": 146.642,
+      "ankle_dorsiflexion": 18.0,
+      "initial_balance": 0.661,
+      "final_balance": 0.63,
+      "steps": 3,
+      "stick_hold": 0.333,
+      "sway_distance": 0.024,
+      "stability_index": 0.6
+    },
+    "fault_analysis": {
+      "trunk_lean": 1.0,
+      "steps": 1.0,
+      "valgus": 1.0,
+      "short_stick": 0.667,
+      "stability_sway": 0.478,
+      "stability_index": 0.4
+    },
+    "elite_comparison": {
+      "metrics": [
+        "Trunk Lean (\u00b0)",
+        "Steps",
+        "Valgus (\u00b0)",
+        "Stick Hold (s)",
+        "Sway Distance",
+        "Stability Index",
+        "Hip Flexion (\u00b0)",
+        "Knee Flexion (\u00b0)",
+        "Overall Quality"
+      ],
+      "athlete_values": [
+        "92.3\u00b0",
+        3,
+        "82.2\u00b0",
+        "0.33s",
+        "0.024",
+        "0.600",
+        "130.6\u00b0",
+        "146.6\u00b0",
+        "0.188"
+      ],
+      "elite_standards": [
+        "\u22648.0\u00b0",
+        "0",
+        "\u22646.0\u00b0",
+        "\u22652.5s",
+        "<0.020",
+        ">0.92",
+        "125-140\u00b0",
+        "135-150\u00b0",
+        ">0.90"
+      ],
+      "assessment": [
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average"
+      ]
+    },
+    "coaching_recommendations": [
+      "\ud83d\udea8 CRITICAL: Excessive trunk lean - Immediate focus on core bracing and vertical alignment",
+      "\ud83d\udea8 CRITICAL: Multiple steps - Develop single-leg stability and landing confidence",
+      "\ud83d\udea8 CRITICAL: Significant knee valgus - Urgent focus on glute strengthening and knee alignment",
+      "\u23f1\ufe0f TECHNICAL: Stick hold duration (0.3s) - Practice 'freeze' positions",
+      "\ud83d\udd04 STABILITY: Excessive body movement - Incorporate proprioception training"
+    ],
+    "training_focus": [
+      "Core stability drills",
+      "Vertical alignment practice",
+      "Plyometric landings"
+    ]
+  },
+  {
+    "analysis_id": "gym1.mp4_20251109_063350",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T06:33:50.817538",
+    "analysis_metadata": {
+      "timestamp": "2025-11-09T05:33:50",
+      "data_points": 11,
+      "fps": 30.0,
+      "version": "2.0"
+    },
+    "performance_summary": {
+      "landing_quality_score": 0.188,
+      "performance_level": "\ud83d\udcdd NEEDS IMPROVEMENT",
+      "performance_color": "\ud83d\udd34",
+      "stability_index": 0.6
+    },
+    "technical_metrics": {
+      "trunk_lean": 92.255,
+      "valgus": 82.15,
+      "hip_flexion": 130.62,
+      "knee_flexion": 146.642,
+      "ankle_dorsiflexion": 18.0,
+      "initial_balance": 0.661,
+      "final_balance": 0.63,
+      "steps": 3,
+      "stick_hold": 0.333,
+      "sway_distance": 0.024,
+      "stability_index": 0.6
+    },
+    "fault_analysis": {
+      "trunk_lean": 1.0,
+      "steps": 1.0,
+      "valgus": 1.0,
+      "short_stick": 0.667,
+      "stability_sway": 0.478,
+      "stability_index": 0.4
+    },
+    "elite_comparison": {
+      "metrics": [
+        "Trunk Lean (\u00b0)",
+        "Steps",
+        "Valgus (\u00b0)",
+        "Stick Hold (s)",
+        "Sway Distance",
+        "Stability Index",
+        "Hip Flexion (\u00b0)",
+        "Knee Flexion (\u00b0)",
+        "Overall Quality"
+      ],
+      "athlete_values": [
+        "92.3\u00b0",
+        3,
+        "82.2\u00b0",
+        "0.33s",
+        "0.024",
+        "0.600",
+        "130.6\u00b0",
+        "146.6\u00b0",
+        "0.188"
+      ],
+      "elite_standards": [
+        "\u22648.0\u00b0",
+        "0",
+        "\u22646.0\u00b0",
+        "\u22652.5s",
+        "<0.020",
+        ">0.92",
+        "125-140\u00b0",
+        "135-150\u00b0",
+        ">0.90"
+      ],
+      "assessment": [
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average"
+      ]
+    },
+    "coaching_recommendations": [
+      "\ud83d\udea8 CRITICAL: Excessive trunk lean - Immediate focus on core bracing and vertical alignment",
+      "\ud83d\udea8 CRITICAL: Multiple steps - Develop single-leg stability and landing confidence",
+      "\ud83d\udea8 CRITICAL: Significant knee valgus - Urgent focus on glute strengthening and knee alignment",
+      "\u23f1\ufe0f TECHNICAL: Stick hold duration (0.3s) - Practice 'freeze' positions",
+      "\ud83d\udd04 STABILITY: Excessive body movement - Incorporate proprioception training"
+    ],
+    "training_focus": [
+      "Core stability drills",
+      "Vertical alignment practice",
+      "Plyometric landings"
+    ]
+  },
+  {
+    "analysis_id": "gym1.mp4_20251109_074353",
+    "video_file": "gym1.mp4",
+    "analysis_timestamp": "2025-11-09T07:43:53.114163",
+    "analysis_metadata": {
+      "timestamp": "2025-11-09T06:43:53",
+      "data_points": 11,
+      "fps": 30.0,
+      "version": "2.0"
+    },
+    "performance_summary": {
+      "landing_quality_score": 0.188,
+      "performance_level": "\ud83d\udcdd NEEDS IMPROVEMENT",
+      "performance_color": "\ud83d\udd34",
+      "stability_index": 0.6
+    },
+    "technical_metrics": {
+      "trunk_lean": 92.255,
+      "valgus": 82.15,
+      "hip_flexion": 130.62,
+      "knee_flexion": 146.642,
+      "ankle_dorsiflexion": 18.0,
+      "initial_balance": 0.661,
+      "final_balance": 0.63,
+      "steps": 3,
+      "stick_hold": 0.333,
+      "sway_distance": 0.024,
+      "stability_index": 0.6
+    },
+    "fault_analysis": {
+      "trunk_lean": 1.0,
+      "steps": 1.0,
+      "valgus": 1.0,
+      "short_stick": 0.667,
+      "stability_sway": 0.478,
+      "stability_index": 0.4
+    },
+    "elite_comparison": {
+      "metrics": [
+        "Trunk Lean (\u00b0)",
+        "Steps",
+        "Valgus (\u00b0)",
+        "Stick Hold (s)",
+        "Sway Distance",
+        "Stability Index",
+        "Hip Flexion (\u00b0)",
+        "Knee Flexion (\u00b0)",
+        "Overall Quality"
+      ],
+      "athlete_values": [
+        "92.3\u00b0",
+        3,
+        "82.2\u00b0",
+        "0.33s",
+        "0.024",
+        "0.600",
+        "130.6\u00b0",
+        "146.6\u00b0",
+        "0.188"
+      ],
+      "elite_standards": [
+        "\u22648.0\u00b0",
+        "0",
+        "\u22646.0\u00b0",
+        "\u22652.5s",
+        "<0.020",
+        ">0.92",
+        "125-140\u00b0",
+        "135-150\u00b0",
+        ">0.90"
+      ],
+      "assessment": [
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average"
+      ]
+    },
+    "coaching_recommendations": [
+      "\ud83d\udea8 CRITICAL: Excessive trunk lean - Immediate focus on core bracing and vertical alignment",
+      "\ud83d\udea8 CRITICAL: Multiple steps - Develop single-leg stability and landing confidence",
+      "\ud83d\udea8 CRITICAL: Significant knee valgus - Urgent focus on glute strengthening and knee alignment",
+      "\u23f1\ufe0f TECHNICAL: Stick hold duration (0.3s) - Practice 'freeze' positions",
+      "\ud83d\udd04 STABILITY: Excessive body movement - Incorporate proprioception training"
+    ],
+    "training_focus": [
+      "Core stability drills",
+      "Vertical alignment practice",
+      "Plyometric landings"
+    ]
+  },
+  {
+    "analysis_id": "gym1-5.mp4_20251109_121010",
+    "video_file": "gym1-5.mp4",
+    "analysis_timestamp": "2025-11-09T12:10:10.223398",
+    "analysis_metadata": {
+      "timestamp": "2025-11-09T11:10:10",
+      "data_points": 11,
+      "fps": 30.0,
+      "version": "2.0"
+    },
+    "performance_summary": {
+      "landing_quality_score": 0.184,
+      "performance_level": "\ud83d\udcdd NEEDS IMPROVEMENT",
+      "performance_color": "\ud83d\udd34",
+      "stability_index": 0.6
+    },
+    "technical_metrics": {
+      "trunk_lean": 92.998,
+      "valgus": 80.667,
+      "hip_flexion": 131.063,
+      "knee_flexion": 146.586,
+      "ankle_dorsiflexion": 18.0,
+      "initial_balance": 0.631,
+      "final_balance": 0.63,
+      "steps": 3,
+      "stick_hold": 0.333,
+      "sway_distance": 0.025,
+      "stability_index": 0.6
+    },
+    "fault_analysis": {
+      "trunk_lean": 1.0,
+      "steps": 1.0,
+      "valgus": 1.0,
+      "short_stick": 0.667,
+      "stability_sway": 0.506,
+      "stability_index": 0.4
+    },
+    "elite_comparison": {
+      "metrics": [
+        "Trunk Lean (\u00b0)",
+        "Steps",
+        "Valgus (\u00b0)",
+        "Stick Hold (s)",
+        "Sway Distance",
+        "Stability Index",
+        "Hip Flexion (\u00b0)",
+        "Knee Flexion (\u00b0)",
+        "Overall Quality"
+      ],
+      "athlete_values": [
+        "93.0\u00b0",
+        3,
+        "80.7\u00b0",
+        "0.33s",
+        "0.025",
+        "0.600",
+        "131.1\u00b0",
+        "146.6\u00b0",
+        "0.184"
+      ],
+      "elite_standards": [
+        "\u22648.0\u00b0",
+        "0",
+        "\u22646.0\u00b0",
+        "\u22652.5s",
+        "<0.020",
+        ">0.92",
+        "125-140\u00b0",
+        "135-150\u00b0",
+        ">0.90"
+      ],
+      "assessment": [
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average"
+      ]
+    },
+    "coaching_recommendations": [
+      "\ud83d\udea8 CRITICAL: Excessive trunk lean - Immediate focus on core bracing and vertical alignment",
+      "\ud83d\udea8 CRITICAL: Multiple steps - Develop single-leg stability and landing confidence",
+      "\ud83d\udea8 CRITICAL: Significant knee valgus - Urgent focus on glute strengthening and knee alignment",
+      "\u23f1\ufe0f TECHNICAL: Stick hold duration (0.3s) - Practice 'freeze' positions",
+      "\ud83d\udd04 STABILITY: Excessive body movement - Incorporate proprioception training"
+    ],
+    "training_focus": [
+      "Core stability drills",
+      "Vertical alignment practice",
+      "Plyometric landings"
+    ]
+  },
+  {
+    "analysis_id": "gym4-2-1.mp4_20251109_121843",
+    "video_file": "gym4-2-1.mp4",
+    "analysis_timestamp": "2025-11-09T12:18:43.375626",
+    "analysis_metadata": {
+      "timestamp": "2025-11-09T11:18:43",
+      "data_points": 11,
+      "fps": 30.0,
+      "version": "2.0"
+    },
+    "performance_summary": {
+      "landing_quality_score": 0.618,
+      "performance_level": "\ud83e\udd49 DEVELOPMENT",
+      "performance_color": "\ud83d\udd35",
+      "stability_index": 0.98
+    },
+    "technical_metrics": {
+      "trunk_lean": 161.056,
+      "valgus": 71.428,
+      "hip_flexion": 163.676,
+      "knee_flexion": 169.399,
+      "ankle_dorsiflexion": 18.0,
+      "initial_balance": 0.6,
+      "final_balance": 0.6,
+      "steps": 0,
+      "stick_hold": 2.4,
+      "sway_distance": 0.01,
+      "stability_index": 0.98
+    },
+    "fault_analysis": {
+      "trunk_lean": 1.0,
+      "steps": 0.0,
+      "valgus": 1.0,
+      "short_stick": 0.2,
+      "stability_sway": 0.2,
+      "stability_index": 0.02
+    },
+    "elite_comparison": {
+      "metrics": [
+        "Trunk Lean (\u00b0)",
+        "Steps",
+        "Valgus (\u00b0)",
+        "Stick Hold (s)",
+        "Sway Distance",
+        "Stability Index",
+        "Hip Flexion (\u00b0)",
+        "Knee Flexion (\u00b0)",
+        "Overall Quality"
+      ],
+      "athlete_values": [
+        "161.1\u00b0",
+        0,
+        "71.4\u00b0",
+        "2.40s",
+        "0.010",
+        "0.980",
+        "163.7\u00b0",
+        "169.4\u00b0",
+        "0.618"
+      ],
+      "elite_standards": [
+        "\u22648.0\u00b0",
+        "0",
+        "\u22646.0\u00b0",
+        "\u22652.5s",
+        "<0.020",
+        ">0.92",
+        "125-140\u00b0",
+        "135-150\u00b0",
+        ">0.90"
+      ],
+      "assessment": [
+        "\u26a0\ufe0f Needs Work",
+        "\ud83c\udfaf Elite",
+        "\u26a0\ufe0f Needs Work",
+        "\u2705 Good",
+        "\ud83d\udd0d Average",
+        "\ud83c\udfaf Elite",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average"
+      ]
+    },
+    "coaching_recommendations": [
+      "\ud83d\udea8 CRITICAL: Excessive trunk lean - Immediate focus on core bracing and vertical alignment",
+      "\ud83d\udea8 CRITICAL: Significant knee valgus - Urgent focus on glute strengthening and knee alignment",
+      "\u2705 STRENGTHS: Demonstrating perfect stick landing, strong finish"
+    ],
+    "training_focus": [
+      "Core stability drills",
+      "Vertical alignment practice",
+      "Plyometric landings"
+    ]
+  },
+  {
+    "analysis_id": "gym1-6.mp4_20251109_130301",
+    "video_file": "gym1-6.mp4",
+    "analysis_timestamp": "2025-11-09T13:03:01.821499",
+    "analysis_metadata": {
+      "timestamp": "2025-11-09T12:03:01",
+      "data_points": 11,
+      "fps": 30.0,
+      "version": "2.0"
+    },
+    "performance_summary": {
+      "landing_quality_score": 0.184,
+      "performance_level": "\ud83d\udcdd NEEDS IMPROVEMENT",
+      "performance_color": "\ud83d\udd34",
+      "stability_index": 0.6
+    },
+    "technical_metrics": {
+      "trunk_lean": 92.998,
+      "valgus": 80.667,
+      "hip_flexion": 131.063,
+      "knee_flexion": 146.586,
+      "ankle_dorsiflexion": 18.0,
+      "initial_balance": 0.631,
+      "final_balance": 0.63,
+      "steps": 3,
+      "stick_hold": 0.333,
+      "sway_distance": 0.025,
+      "stability_index": 0.6
+    },
+    "fault_analysis": {
+      "trunk_lean": 1.0,
+      "steps": 1.0,
+      "valgus": 1.0,
+      "short_stick": 0.667,
+      "stability_sway": 0.506,
+      "stability_index": 0.4
+    },
+    "elite_comparison": {
+      "metrics": [
+        "Trunk Lean (\u00b0)",
+        "Steps",
+        "Valgus (\u00b0)",
+        "Stick Hold (s)",
+        "Sway Distance",
+        "Stability Index",
+        "Hip Flexion (\u00b0)",
+        "Knee Flexion (\u00b0)",
+        "Overall Quality"
+      ],
+      "athlete_values": [
+        "93.0\u00b0",
+        3,
+        "80.7\u00b0",
+        "0.33s",
+        "0.025",
+        "0.600",
+        "131.1\u00b0",
+        "146.6\u00b0",
+        "0.184"
+      ],
+      "elite_standards": [
+        "\u22648.0\u00b0",
+        "0",
+        "\u22646.0\u00b0",
+        "\u22652.5s",
+        "<0.020",
+        ">0.92",
+        "125-140\u00b0",
+        "135-150\u00b0",
+        ">0.90"
+      ],
+      "assessment": [
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\u26a0\ufe0f Needs Work",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average",
+        "\ud83d\udd0d Average"
+      ]
+    },
+    "coaching_recommendations": [
+      "\ud83d\udea8 CRITICAL: Excessive trunk lean - Immediate focus on core bracing and vertical alignment",
+      "\ud83d\udea8 CRITICAL: Multiple steps - Develop single-leg stability and landing confidence",
+      "\ud83d\udea8 CRITICAL: Significant knee valgus - Urgent focus on glute strengthening and knee alignment",
+      "\u23f1\ufe0f TECHNICAL: Stick hold duration (0.3s) - Practice 'freeze' positions",
+      "\ud83d\udd04 STABILITY: Excessive body movement - Incorporate proprioception training"
+    ],
+    "training_focus": [
+      "Core stability drills",
+      "Vertical alignment practice",
+      "Plyometric landings"
+    ]
+  }
+]
